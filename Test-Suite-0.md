@@ -12,7 +12,7 @@
 
 ![](http://i.imgur.com/A0A1uxs.png)
  
-3.	Open readme file and follow instructions to run Testapp as a chrome app
+3.	Open Readme file (https://github.com/taylorstadeli/L1/wiki/Readme) and follow instructions to run Testapp as a chrome app
 
 **Tests**
 
