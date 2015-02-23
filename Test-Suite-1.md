@@ -8,9 +8,13 @@
  
 **Tests:**
 **Test Case Number:** L1-1-00
+
 **Authors:** Lysa Pinto, Nick Sohm, Taylor Stadeli
+
 **Name:** Verifying the Pie Chart and Bar Graph
+
 *Purpose: * To ensure the Pie Chart and Bar Graph load and you can see the data.
+
 **Precondition:** You have a computer and an internet browser up and running.
 
 **Steps:**
