@@ -9,6 +9,7 @@
 2.	Click on “download zip” in the bottom right corner
  
 **Tests:**
+
 **Test Case Number:** L1-1-00
 
 **Authors:** Lysa Pinto, Nick Sohm, Taylor Stadeli
