@@ -1,7 +1,9 @@
 **Test Session Suite 1**
 
 **Product Name:** Top 25 Most Followed Instagram Users
+
 **Team Members:** Lysa Pinto, Nick Sohm, Taylor Stadeli
+
 **Setup Information**
 1.	Open https://github.com/taylorstadeli/L1
 2.	Click on “download zip” in the bottom right corner
