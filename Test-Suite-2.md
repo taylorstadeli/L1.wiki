@@ -14,7 +14,7 @@
 
 **Authors:** Lysa Pinto, Nick Sohm, Taylor Stadeli
 
-**Name:** Verifying the Pie Chart and Bar Graph
+**Name:** Verifying the Scroll Bar View
 
 **Purpose:** To ensure the Scroll Bar view loads and you can see the data.
 
