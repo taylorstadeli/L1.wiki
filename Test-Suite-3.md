@@ -25,4 +25,5 @@
 1.	Find where you saved the downloaded file to your computer and open it.
 2.	Find the file “index.html” right click the file and select “open with” and scroll to your preferred    internet browser.
 3.	Scroll through the three categories on the page and verify that you can see the different users and their profile pictures, and are able to click on any picture to navigate to the appropriate Instagram page.
-4.      Click on the "Pie Chart" and "Bar Graph" buttons to ensure that they are similar to the following screen captures: ![Categories](http://i.imgur.com/cuh6nKF.png), ![Pie Chart](http://i.imgur.com/HYXN2lb.png), ![Bar Graph](http://i.imgur.com/KRwzBuS.png)
+4.      Click on the "Pie Chart" and "Bar Graph" buttons to ensure that they are similar to the following screen captures:
+![Categories](http://i.imgur.com/cuh6nKF.png) ![Pie Chart](http://i.imgur.com/HYXN2lb.png) ![Bar Graph](http://i.imgur.com/KRwzBuS.png)
